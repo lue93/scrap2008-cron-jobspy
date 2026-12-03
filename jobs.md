@@ -249,3 +249,9 @@
 | indeed | Especialista de IA                                                                  | Banco Industrial do Brasil | São Paulo, SP, Brazil |            |            |              |              | https://br.indeed.com/viewjob?jk=21bd13bfee9f2a95 |
 | indeed | 3771: Analista de Segurança da Informação Sênior (Product Security & Cybersecurity) | Mazzatech                  | São Paulo, SP, Brazil |            |            |              |              | https://br.indeed.com/viewjob?jk=06a56ae6da410b94 |
 | indeed | Analista de Segurança da Informação Sênior (Product Security & Cybersecurity)       | TOPMIND                    | São Paulo, SP, Brazil |            |            |              |              | https://br.indeed.com/viewjob?jk=f8051b9946f21aa0 |
+
+### 🕒 Coleta realizada em: 03/12/2026 às 23:59 (UTC)
+
+| indeed | QA Junior/Pleno/Senior                                                              | Cadmus                     | São Paulo, SP, Brazil |            |            |              |              | https://br.indeed.com/viewjob?jk=4ab2f677dbc450e2 |
+| indeed | Especialista de IA                                                                  | Banco Industrial do Brasil | São Paulo, SP, Brazil |            |            |              |              | https://br.indeed.com/viewjob?jk=21bd13bfee9f2a95 |
+| indeed | 3771: Analista de Segurança da Informação Sênior (Product Security & Cybersecurity) | Mazzatech                  | São Paulo, SP, Brazil |            |            |              |              | https://br.indeed.com/viewjob?jk=06a56ae6da410b94 |
