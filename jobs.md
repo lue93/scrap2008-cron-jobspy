@@ -330,3 +330,7 @@
 | indeed | ARQUITETO DE SISTEMAS PLENO – PRESENCIAL – SÃO PAULO/SP | Ibrowse Consultoria e Informatica LTDA | São Paulo, SP, Brazil | fulltime   |            |              |              | https://br.indeed.com/viewjob?jk=4be193dd7fd7dd60 |
 | indeed | Software Engineer Specialist I                          | Banco Bradesco                         | Barueri, SP, Brazil   | nan        |            |              |              | https://br.indeed.com/viewjob?jk=b736e80e961dde14 |
 | indeed | Controls Engineer I                                     | Dennis Group Brazil                    | São Paulo, SP, Brazil | nan        |            |              |              | https://br.indeed.com/viewjob?jk=c44aba29df290e25 |
+
+### 🕒 Coleta realizada em: 14/12/2026 às 12:46 (UTC)
+
+| indeed | Senior Java Backend Engineer | EY        | São Paulo, SP, Brazil |            |            |              |              | https://br.indeed.com/viewjob?jk=18a8de0178ab9c66 |
