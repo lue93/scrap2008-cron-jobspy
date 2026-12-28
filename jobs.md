@@ -476,3 +476,8 @@
 ### 🕒 Coleta realizada em: 27/12/2026 às 04:38 (UTC)
 
 | indeed | Specialist Data Engineer | DataOps & Data Platform | Getnet    | São Paulo, SP, Brazil |            |            |              |              | https://br.indeed.com/viewjob?jk=8be515537490e9d7 |
+
+### 🕒 Coleta realizada em: 28/12/2026 às 05:00 (UTC)
+
+| site   | title   | company   | location   | job_type   | interval   | min_amount   | max_amount   | job_url   |
+|--------|---------|-----------|------------|------------|------------|--------------|--------------|-----------|
