@@ -6,7 +6,7 @@ Uses JobSpy MCP Server to aggretate job posting recursively with cron dispatcher
 
 <!--START_SECTION:jobs-->
 
-*Última atualização automatizada: **29/12/2026 às 06:08 (UTC)***
+*Última atualização automatizada: **30/12/2026 às 05:13 (UTC)***
 
 | site   | title                                              | company   | location              | job_type   | interval   | min_amount   | max_amount   | job_url                                           |
 |:-------|:---------------------------------------------------|:----------|:----------------------|:-----------|:-----------|:-------------|:-------------|:--------------------------------------------------|

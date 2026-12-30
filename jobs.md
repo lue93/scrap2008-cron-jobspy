@@ -486,3 +486,8 @@
 
 | indeed | Specialist Software Engineer TECH GROWTH - BACKEND | iFood     | Osasco, SP, Brazil    |            |            |              |              | https://br.indeed.com/viewjob?jk=52705b60c8ff238d |
 | indeed | Senior Cybersecurity Engineer                      | EY        | São Paulo, SP, Brazil |            |            |              |              | https://br.indeed.com/viewjob?jk=8b17b7ff095a6207 |
+
+### 🕒 Coleta realizada em: 30/12/2026 às 05:13 (UTC)
+
+| indeed | Specialist Software Engineer TECH GROWTH - BACKEND | iFood     | Osasco, SP, Brazil    |            |            |              |              | https://br.indeed.com/viewjob?jk=52705b60c8ff238d |
+| indeed | Senior Cybersecurity Engineer                      | EY        | São Paulo, SP, Brazil |            |            |              |              | https://br.indeed.com/viewjob?jk=8b17b7ff095a6207 |
