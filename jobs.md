@@ -503,3 +503,8 @@
 
 | indeed | Analista de Engenharia de Dados Sênior - Área Gerir Finanças PJ | Itaú Unibanco | São Paulo, SP, Brazil |            |            |              |              | https://br.indeed.com/viewjob?jk=2ec14f1ec30f37ef |
 | indeed | Especialista em Engenharia de Software                          | Laqus         | São Paulo, SP, Brazil |            |            |              |              | https://br.indeed.com/viewjob?jk=705596c3bec94f27 |
+
+### 🕒 Coleta realizada em: 02/01/2027 às 05:03 (UTC)
+
+| indeed | Analista de Engenharia de Dados Sênior - Área Gerir Finanças PJ | Itaú Unibanco | São Paulo, SP, Brazil |            |            |              |              | https://br.indeed.com/viewjob?jk=2ec14f1ec30f37ef |
+| indeed | Especialista em Engenharia de Software                          | Laqus         | São Paulo, SP, Brazil |            |            |              |              | https://br.indeed.com/viewjob?jk=705596c3bec94f27 |
